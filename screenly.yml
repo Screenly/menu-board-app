@@ -618,3 +618,9 @@ settings:
         advanced: true
         display_order: 4
         help_text: For debugging purposes to display errors on the screen.
+  sentry_dsn:
+    type: secret
+    title: Sentry Client Key
+    optional: true
+    is_global: true
+    help_text: Sentry Client Key from Sentry SDK for error capturing.
