@@ -3,6 +3,7 @@ import './css/style.css'
 import {
   getSettingWithDefault,
   setupErrorHandling,
+  setupSentry,
   signalReady,
 } from '@screenly/edge-apps'
 // Side-effect import: registers <auto-scaler> as a custom element
@@ -144,6 +145,7 @@ function initializeMenuBoard(): void {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+  setupSentry('menu-board-app')
   setupErrorHandling()
 
   try {
